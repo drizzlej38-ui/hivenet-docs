@@ -1,5 +1,10 @@
 # hivenet-docs
 HiveNet distributed sovereignty infrastructure - documentation and architecture
+
+## Cross-project architecture research
+
+- [Recursive Multiscale Network Architecture (RMNA)](research/RECURSIVE_MULTISCALE_NETWORK_ARCHITECTURE.md) — exploratory, non-normative research specification for autonomous heterogeneous nodes, lateral and vertical composition, multiscale organization, and controlled contribution exchange. Intended to be reusable across DDI, HiveNet, and other projects; does not supersede project-specific architectures.
+
 ## Security research additions
 
 - [Government Data Integration and Civil-Liberties Risks](research/government-data-systems/2026-11-26-government-data-integration-and-civil-liberties.md) — sourced research note covering ICE/Palantir, Oracle and classified cloud, federal AI procurement, U.S.-citizen misidentification, privacy, and oversight questions (2026-11-26).
