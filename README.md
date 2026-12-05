@@ -8,6 +8,8 @@ HiveNet distributed sovereignty infrastructure - documentation and architecture
 
 ## Cross-project architecture research
 
+- [Controlled Collective Intelligence and Sovereign Development](research/CONTROLLED-COLLECTIVE-INTELLIGENCE.md) — records the proposed digital-hive-mind research direction, bounded emergence, queen/worker specialization, OmniVoice, shared compute, sovereignty requirements, and evaluation criteria; proposed and unvalidated.
+
 - [Recursive Multiscale Network Architecture (RMNA)](research/RECURSIVE_MULTISCALE_NETWORK_ARCHITECTURE.md) — exploratory, non-normative research specification for autonomous heterogeneous nodes, lateral and vertical composition, multiscale organization, and controlled contribution exchange. Intended to be reusable across DDI, HiveNet, and other projects; does not supersede project-specific architectures.
 
 ## Security research additions
