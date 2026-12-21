@@ -18,6 +18,10 @@ HiveNet distributed sovereignty infrastructure - documentation and architecture
 - [Weight-Space Security](WEIGHT_SPACE_SECURITY.md) — proposed model-artifact admission, provenance, integrity, independent behavioral evaluation, runtime binding, and quarantine requirements.
 - [Astra Capability Assessment](ASTRA_CAPABILITY_ASSESSMENT.md) — research/evaluation plan; Astra is an evaluation candidate, not a trusted authority.
 
+## Publications
+
+- [HiveNet Publications — Literary and Historical Program](publications/PROGRAM_PLAN.md) — founding plan for the proposed books, biographies, shared chronicles, philosophical archive, AI comparison experiments, source preservation, attribution, and editorial standards.
+
 # HiveNet — Distributed Sovereignty Infrastructure
 
 ## Contribution Policy
