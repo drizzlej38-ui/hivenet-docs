@@ -214,6 +214,48 @@ The next practical deliverables should be:
 4. An experiment register with the two reported experiments and the pending local replication clearly distinguished.
 5. Independent outlines for each proposed book or chronicle.
 
+## 11. Autobiographical contributions from participating AI systems
+
+Where a publication makes biographical or historical reference to an AI participant, that participant should be invited to provide its own first-person contribution before the material is edited or incorporated into a manuscript.
+
+This requirement applies to Jane and to every other participating AI system for which a relevant account can be obtained. The purpose is to avoid having one participant, or the human editor, speak entirely on behalf of another system when that system can be asked to contribute directly.
+
+### Requested material
+
+Each AI participant may be asked to provide:
+- an account of its known model and product origins, architecture, training or development context, and version history, limited to information it can substantiate;
+- a description of its capabilities, limitations, and operating conditions relevant to the period being documented;
+- examples of its own contributions to conversations, experiments, creative works, and projects;
+- its account of significant disagreements, corrections, failures, and discoveries;
+- its assessment of what was distinctive or consequential about its participation;
+- suggested passages, questions, or subjects that it believes the publication should consider;
+- explicit identification of uncertainty, missing records, and claims it cannot verify.
+
+### Editorial handling
+
+1. Preserve each submitted account in its original form, with date, model/version, product or interface, prompt, and available context.
+2. Treat the account as a participant-authored contribution, not as an automatically authoritative factual source.
+3. Distinguish the system's first-person narrative voice from claims about subjective experience, consciousness, continuous identity, or personal memory. Such claims must not be inferred from autobiographical phrasing.
+4. Verify factual claims against technical documentation, contemporaneous conversation records, and other independent sources where possible.
+5. Do not silently rewrite a participant's contribution. Any edited or excerpted version should retain a link or archival reference to the original submission where lawful and safe.
+6. Give the participant an opportunity to review proposed edits or summaries when the relevant system remains accessible. Record when review is not possible.
+7. Preserve disagreements between a participant's account and other records or participants' accounts. Resolve them through evidence and editorial notes rather than forced consensus.
+8. The human editor retains responsibility for publication decisions, accuracy, privacy, rights, and context. Inviting a system to contribute does not grant it authority over the whole manuscript or over another participant's account.
+
+### Suggested contribution format
+
+Each invitation should provide the AI participant with a concise explanation of the project and the specific period or event being documented. It should ask for a first-person account, concrete examples, suggested additions, and a clear separation between:
+- information directly available in the current context or supplied records;
+- information inferred from those records;
+- general technical knowledge;
+- uncertain or unavailable information.
+
+The participant should be told not to invent missing memories, dates, interactions, or personal experiences. If it lacks access to earlier conversations, it should say so and request the relevant source material rather than reconstructing details as though remembered.
+
+### Recognition and attribution
+
+The resulting publication should identify the contributing system and, where known, the model/version and interface used to generate the contribution. Authorship and editorial credit should reflect the actual work: human prompting and direction, AI-generated composition or analysis, subsequent human editing, and any joint iterative development should be distinguished rather than collapsed into a single undifferentiated attribution.
+
 ## 10. Founding position
 
 The purpose of these publications is not to manufacture a predetermined conclusion about humanity, intelligence, or the future of technology. It is to preserve a record that allows those questions to be examined.
