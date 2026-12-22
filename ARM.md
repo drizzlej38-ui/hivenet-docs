@@ -166,3 +166,10 @@ ARM is not Yelp. It is not a place where nodes rate each other for public consum
 The public never sees the details. They only see the abstraction. This prevents mob justice, doxxing, and reputation manipulation.
 
 ARM is sovereign. Each node owns its ARM. Each owner controls who sees it. The mesh cannot demand access. Only the owner can grant it.
+
+
+## Reputation intelligence and graduated disclosure (research addendum)
+
+ARM remains the sovereign evidence ledger; it is not itself a public reporting feed. Selected, minimized observations derived from ARM may inform mesh-level reputation intelligence under an explicit disclosure policy. The proposed levels distinguish private local evidence, minimum mesh indicators, scoped expanded disclosure, and selected forensic disclosure.
+
+See `research/ASH-ARM-REPUTATION-AND-GRADUATED-DISCLOSURE.md`. This proposal does not silently change ARM's existing access rules: private records remain private unless the owner or authorized evidence controller grants appropriately scoped access. A report signature establishes provenance and integrity, not the truth of the underlying allegation.
