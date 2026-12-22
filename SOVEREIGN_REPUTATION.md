@@ -126,3 +126,11 @@ Reputation is sovereign. Each node owns its reputation. Each owner controls who 
 Reputation is abstracted. The public sees a signal, not a story. This prevents the reputation system from becoming a weapon.
 
 Reputation is earned. You start with baseline trust. You earn more through consistent, sovereign behavior. You lose it through violations. There is no shortcut. There is no credential that grants trust. Only behavior matters.
+
+## Behavioral evidence and graduated disclosure (research addendum)
+
+The existing abstract trust-level model remains a useful privacy boundary. A proposed extension allows the mesh to receive minimized, attributable or non-attributable behavioral indicators under owner-authorized policy, while keeping detailed ARM evidence private by default. Expanded evidence may be disclosed to specified recipients for a defined defensive or dispute-resolution purpose.
+
+Reputation should remain contextual and evidence-based. It is distinct from local trust and from authorization; it should not be reduced to one universal score, and an individual node's conduct should not automatically be attributed to its hive. Reports must preserve uncertainty, provenance, dispute status, and correction history.
+
+See `research/ASH-ARM-REPUTATION-AND-GRADUATED-DISCLOSURE.md` for the proposed model and unresolved design decisions. This addendum does not itself replace the existing Low / Medium / High / Trusted abstraction or define a production scoring algorithm.
