@@ -278,3 +278,12 @@ The system should choose the least-authority topology that satisfies the encount
 - Capsule onboarding where a new participant only needs to learn an established dialect.
 
 This avoids inserting a third node merely because a narrative example contains one. The relay is an available security and coordination mechanism, not a universal prerequisite.
+
+
+## 14. ASH behavioral intelligence and graduated reputation disclosure
+
+The bilateral sandboxed gateways described here may be equipped with ASH capabilities to observe policy-relevant behavior at communication boundaries. Their observations can inform both collective immune memory and Sovereign Reputation; these are related but distinct uses.
+
+A security or behavioral phenotype may be shared in minimized form under an authorized disclosure policy, while actor-linked evidence and exact interaction details remain private unless the affected owner authorizes expanded disclosure. Reputation evidence must distinguish observed conduct from inference, attempted actions from successful impact, and an individual node's behavior from hive-level responsibility.
+
+See `research/ASH-ARM-REPUTATION-AND-GRADUATED-DISCLOSURE.md` for the proposed relationship between ASH, ARM, reputation, evidence quality, graduated disclosure, and local trust decisions. This addendum does not imply that a gateway's observations alone establish guilt or grant it authority to impose mesh-wide sanctions.
