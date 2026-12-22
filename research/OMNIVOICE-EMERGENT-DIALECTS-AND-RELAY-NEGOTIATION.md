@@ -219,3 +219,62 @@ The intended outcome is a network in which nodes can develop their own languages
 
 **Document status:** Foundational research addendum; proposed and unvalidated.  
 **Implementation status:** No implementation, performance result, or security guarantee is asserted by this document.
+
+
+## 13. Third-node roles: relay, introducer, and capsule learner
+
+The phrase “third node” does not describe one mandatory participant or one fixed topology. A third node may serve different roles, and the architecture must distinguish them.
+
+### 13.1 Direct encounter: no third node
+
+If two nodes can discover one another and establish a mutually authenticated, policy-constrained channel safely, they can negotiate directly. No intermediary is inherently required. They may still use local sandboxing and strict capability limits at both endpoints.
+
+### 13.2 Disposable gateway or triage relay
+
+A third node may provide a temporary, isolated conduit when the endpoints cannot or should not communicate directly during initial negotiation. It may be a disposable gateway/triage node, or another node running an appropriately constrained and verified relay role.
+
+In this arrangement, the third node facilitates the exchange but does not need to become a member of the resulting dialect relationship. It may leave the ordinary communication path after the endpoints establish and validate their own direct authenticated channel.
+
+“Disposable” describes the relay instance or session lifecycle, not an assumption that evidence, logs, or security obligations can be discarded without policy. Any retained records must follow explicit minimization and retention rules.
+
+### 13.3 Introduction or referral: Hive A introduces Hive R to Hive G
+
+A different topology is an introduction by an existing participant. For example, a node in Hive A may introduce a node in Hive R to a node in Hive G. Here, the third node is not merely a blind relay: it is a known intermediary or introducer that supplies a referral, context, or invitation.
+
+The introducer may:
+- Provide a signed or otherwise verifiable introduction.
+- Share only the minimum context necessary to explain why the parties are being introduced.
+- Help the parties discover compatible communication or capsule versions.
+- Participate in a three-party negotiation if all parties explicitly agree.
+- Withdraw once the introduced nodes establish their own relationship.
+
+An introduction is evidence of a relationship or referral, not proof that the introduced party is trustworthy. Each receiving node must independently verify identity, apply local admission policy, and decide whether to proceed. The introducer cannot grant authority on behalf of either hive unless it has a separately defined and valid delegation.
+
+### 13.4 Capsule learner or onboarding participant
+
+A third node may simply be the next participant to receive a capsule and learn an already established dialect. It need not have acted as a relay or introducer. It validates the capsule's provenance, compatibility, and semantics, then independently decides whether to adopt the dialect, selectively incorporate it, or use translation while retaining its native dialect.
+
+Learning the dialect does not automatically make the node a trusted member of either originating hive, nor does it inherit the original pair's private relationship state or permissions.
+
+### 13.5 Role separation
+
+| Role | Function | Required relationship |
+|---|---|---|
+| Direct peer | Negotiates with another node | Two-party relationship |
+| Relay / triage gateway | Temporarily carries or mediates negotiation traffic | No permanent membership required |
+| Introducer / referral node | Introduces parties and may provide bounded context | Existing relationship with one or both parties |
+| Third-node learner | Validates and learns from a capsule | May join a conversation by mutual acceptance |
+| Three-party participant | Negotiates or communicates as a member of a group | Explicit agreement by all participants |
+
+One physical or logical node may perform more than one role, but the role and authority must be explicit for each session. A gateway should not silently become an introducer, and an introducer should not silently become a trusted relay.
+
+### 13.6 Architectural question
+
+The system should choose the least-authority topology that satisfies the encounter:
+
+- Direct negotiation where safe and feasible.
+- Temporary relay where a protected conduit is needed.
+- Introduction where an existing relationship helps discover or contextualize a new peer.
+- Capsule onboarding where a new participant only needs to learn an established dialect.
+
+This avoids inserting a third node merely because a narrative example contains one. The relay is an available security and coordination mechanism, not a universal prerequisite.
