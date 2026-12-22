@@ -94,3 +94,12 @@ ASH defines the "healthy baseline" for each node class. An archive node behaving
 HiveNet Architecture | ASH v1.0
 Builds on: DRAGON_RADAR v1.0, ENDCAP v1.0, AGP_FEDERATION v1.0
 CC0-1.0 — No rights reserved. Carry it forward.
+
+
+## 6. Reputation intelligence and graduated disclosure (research addendum)
+
+ASH-derived behavioral phenotypes may inform both collective defensive learning and Sovereign Reputation. These are distinct outputs: a generic detection pattern can be shared for defense, while an attributable behavioral report may inform reputation under a separate disclosure policy.
+
+The minimum-disclosure model, evidence-quality distinctions, trusted-relationship abuse phenotype, and safeguards against false or correlated reports are specified as a proposed extension in `research/ASH-ARM-REPUTATION-AND-GRADUATED-DISCLOSURE.md`.
+
+This cross-reference does not change the current ASH v1.0 behavior or authorize automatic mesh-wide reputation sanctions. Hashes support integrity or controlled matching; they do not by themselves anonymize data or prove an allegation. Any Level 1 mesh sharing must be covered by the owner's pre-authorized policy, and expanded evidence requires scoped authorization.
